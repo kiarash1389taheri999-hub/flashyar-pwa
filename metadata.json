@@ -1,0 +1,6 @@
+{
+  "name": "همیار درس",
+  "description": "اپلیکیشن مطالعه، پرسش و پاسخ، فلش‌کارت، پرینت A4 و اسکن هوشمند جزوه با همگام‌سازی ابری",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
